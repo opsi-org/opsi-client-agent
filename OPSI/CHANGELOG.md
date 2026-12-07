@@ -1,5 +1,10 @@
 ﻿# Changelog of opsi-client-agent
 
+## [unreleased] - yyyy-mm-dd
+
+### New
+- Add product icon
+
 ## [4.3.28.5-2] - 2026-11-26
 
 ### Fixed
