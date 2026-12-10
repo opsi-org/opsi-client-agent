@@ -2,8 +2,15 @@
 
 ## [unreleased] - yyyy-mm-dd
 
+## [4.3.28.5-3] - 2026-12-10
+
 ### New
 - Add product icon
+
+### Changed
+- Update opsi-script to 4.12.25.0 (Windows 64-bit build, WOW64 compatible behavior; the 32-bit build stays the default) (Jan Schneider <j.schneider@uib.de>)
+- Update opsi-notifier to 4.3.4.0 (Jan Schneider <j.schneider@uib.de>)
+- Update opsi-client-systray to 4.3.1.0 (Jan Schneider <j.schneider@uib.de>)
 
 ## [4.3.28.5-2] - 2026-11-26
 
