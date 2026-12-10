@@ -8,7 +8,7 @@
 ### Changed
 - Update opsiclientd to 4.3.29.3 (Jan Schneider <j.schneider@uib.de>)
 - Update openssl to 3.5.10 (Jan Schneider <j.schneider@uib.de>)
-- Update opsi-script to 4.12.25.0 (Windows 64-bit build, WOW64 compatible behavior; the 32-bit build stays the default) (Jan Schneider <j.schneider@uib.de>)
+- Update opsi-script to 4.12.25.1 (Windows 64-bit build, WOW64 compatible behavior; the 32-bit build stays the default) (Jan Schneider <j.schneider@uib.de>)
 - Update opsi-notifier to 4.3.4.0 (Jan Schneider <j.schneider@uib.de>)
 - Update opsi-client-systray to 4.3.1.0 (Jan Schneider <j.schneider@uib.de>)
 
