@@ -13,7 +13,7 @@ pull-binaries:
  # opsi-script binaries - only needed for netboot
   - name: opsi-script-bin
     server-type: binaryindex
-    destination: CLIENT_DATA/files
+    destination: CLIENT_DATA/files/opsi-script
     extract: true
     post-script: []
     os: windows
@@ -67,7 +67,7 @@ pull-binaries:
   # opsi-notifier
   - name: opsi-notifier
     server-type: binaryindex
-    destination: CLIENT_DATA/files
+    destination: CLIENT_DATA/files/opsi-notifier
     extract: true
     post-script: []
     os: windows
@@ -78,7 +78,7 @@ pull-binaries:
   # opsi-systray
   - name: opsi-client-systray
     server-type: binaryindex
-    destination: CLIENT_DATA/files
+    destination: CLIENT_DATA/files/opsi-client-systray
     extract: true
     post-script: []
     os: windows

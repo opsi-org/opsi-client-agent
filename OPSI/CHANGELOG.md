@@ -4,6 +4,7 @@
 
 ### Changed
 - Update opsiclientd to 4.3.29.4 (opsi-script.architecture) (Jan Schneider <j.schneider@uib.de>)
+- Use the archives of opsi-script, opsi-notifier and opsi-client-systray without a surrounding directory (Jan Schneider <j.schneider@uib.de>)
 
 ## [4.3.29.3-1] - 2026-12-10
 
