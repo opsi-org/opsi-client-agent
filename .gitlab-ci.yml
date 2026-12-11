@@ -55,8 +55,9 @@ windows_make_msi:
   stage: package
   tags:
     - windows
+    - x64
   script:
-    - powershell -ExecutionPolicy ByPass -c "irm http://binaryindex.uib.gmbh/development/opsi-dev-tools/windows/x86/installer.ps1 | iex"
+    - powershell -ExecutionPolicy ByPass -c "irm http://binaryindex.uib.gmbh/development/opsi-dev-tools/windows/x64/installer.ps1 | iex"
     - Copy-Item CLIENT_DATA\oca-installation-helper.exe -Destination opsi-client-agent-installer.exe
     - Invoke-WebRequest -UseBasicParsing -Uri "https://github.com/wixtoolset/wix3/releases/download/wix3141rtm/wix314-binaries.zip" -OutFile wix-binaries.zip
     - Expand-Archive wix-binaries.zip -DestinationPath wix
