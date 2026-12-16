@@ -5,6 +5,7 @@
 ### Added
 - Create startmenu entry for the new OPSI Kiosk (Jan Schneider <j.schneider@uib.de>)
 ### Changed
+- Use the OPSI Kiosk icon for its start menu entry
 - Update opsi-deploy-client-agent to 4.3.2.3 (Jan Schneider <j.schneider@uib.de>)
 - Update oca-installation-helper to 4.3.9.0 (Jan Schneider <j.schneider@uib.de>)
 - Update motd-notifier to 4.3.3.0 (Jan Schneider <j.schneider@uib.de>)

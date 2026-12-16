@@ -827,7 +827,12 @@ DefFunc install_configuration() : void
 	Files_copy_versionfile
 	
 	Comment "Creating OPSI Kiosk Start menu entry"
+	MarkErrorNumber
+	Files_install_kiosk_icon
 	LinkFolder_install_kiosk
+	if ErrorsOccurredSinceMark > 0
+		IsFatalError "Failed to install OPSI Kiosk Start menu entry"
+	endif
 	
 	Defvar $InstallingVersion$ = strLoadTextFileWithEncoding("%ScriptPath%\files\opsi-client-agent.version", "utf-8")
 	Defvar $OCANoModify$ = "REG_DWORD:0"
@@ -850,6 +855,9 @@ DefFunc install_configuration() : void
 	[Files_copy_versionfile]
 	copy "%ScriptPath%\files\opsi-client-agent.version" "$BaseDir$\"
 
+	[Files_install_kiosk_icon]
+	copy "%ScriptPath%\files\opsi-kiosk.ico" "$BaseDir$\"
+
 	[LinkFolder_install_kiosk]
 	set_basefolder common_programs
 	set_subfolder ""
@@ -857,6 +865,7 @@ DefFunc install_configuration() : void
 		name: OPSI Kiosk
 		target: "%System%\rundll32.exe"
 		parameters: url.dll,FileProtocolHandler https://localhost:4441/webkiosk/launch
+		icon_file: "$BaseDir$\opsi-kiosk.ico"
 	end_link
 
 	[Registry_SetUninstallEntries]
