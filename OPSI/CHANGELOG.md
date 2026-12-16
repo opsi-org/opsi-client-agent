@@ -8,7 +8,7 @@
 - Update opsi-deploy-client-agent to 4.3.2.3 (Jan Schneider <j.schneider@uib.de>)
 - Update oca-installation-helper to 4.3.9.0 (Jan Schneider <j.schneider@uib.de>)
 - Update motd-notifier to 4.3.3.0 (Jan Schneider <j.schneider@uib.de>)
-- Update opsi-script to 4.12.25.3 (Jan Schneider <j.schneider@uib.de>)
+- Update opsi-script to 4.12.25.4 (Jan Schneider <j.schneider@uib.de>)
 - Update opsiclientd to 4.3.29.5 (Jan Schneider <j.schneider@uib.de>)
 
 ## [4.3.29.4-1] - 2026-12-11
