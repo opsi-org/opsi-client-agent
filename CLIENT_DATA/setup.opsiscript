@@ -829,6 +829,14 @@ DefFunc install_configuration() : void
 	Comment "Creating OPSI Kiosk Start menu entry"
 	MarkErrorNumber
 	Files_install_kiosk_icon
+	if ErrorsOccurredSinceMark > 0
+		IsFatalError "Failed to install OPSI Kiosk icon"
+	endif
+	ShellInAnIcon_set_kiosk_icon_permissions
+	if not ("0" = GetLastExitcode)
+		IsFatalError "Failed to set permissions on OPSI Kiosk icon"
+	endif
+	MarkErrorNumber
 	LinkFolder_install_kiosk
 	if ErrorsOccurredSinceMark > 0
 		IsFatalError "Failed to install OPSI Kiosk Start menu entry"
@@ -857,6 +865,9 @@ DefFunc install_configuration() : void
 
 	[Files_install_kiosk_icon]
 	copy "%ScriptPath%\files\opsi-kiosk.ico" "$BaseDir$\"
+
+	[ShellInAnIcon_set_kiosk_icon_permissions]
+	icacls "$BaseDir$\opsi-kiosk.ico" /grant:r "*S-1-5-32-545:R"
 
 	[LinkFolder_install_kiosk]
 	set_basefolder common_programs
