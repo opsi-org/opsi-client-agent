@@ -3,7 +3,7 @@
 ## [4.3.29.5-1] - 2026-12-16
 
 ### Added
-- Create startmenu entry for the new OPSI Kiosk
+- Create startmenu entry for the new OPSI Kiosk (Jan Schneider <j.schneider@uib.de>)
 ### Changed
 - Update opsi-deploy-client-agent to 4.3.2.3 (Jan Schneider <j.schneider@uib.de>)
 - Update oca-installation-helper to 4.3.9.0 (Jan Schneider <j.schneider@uib.de>)
