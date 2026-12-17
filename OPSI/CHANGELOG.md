@@ -3,7 +3,8 @@
 ## [4.3.29.6-1] - 2026-12-17
 
 ### Changed
-- Rename OPSI Kiosk to OPSI-Web-Kiosk
+- Rename OPSI Kiosk to OPSI-Web-Kiosk (Jan Schneider <j.schneider@uib.de>)
+- Update opsiclientd to 4.3.29.6 (Jan Schneider <j.schneider@uib.de>)
 
 ## [4.3.29.5-1] - 2026-12-16
 
