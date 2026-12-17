@@ -1,5 +1,10 @@
 ﻿# Changelog of opsi-client-agent
 
+## [4.3.29.6-1] - 2026-12-17
+
+### Changed
+- Rename OPSI Kiosk to OPSI-Web-Kiosk
+
 ## [4.3.29.5-1] - 2026-12-16
 
 ### Added

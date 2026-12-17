@@ -826,20 +826,22 @@ DefFunc install_configuration() : void
 	Files_copy_uninst
 	Files_copy_versionfile
 	
-	Comment "Creating OPSI Kiosk Start menu entry"
+	Comment "Creating OPSI-Web-Kiosk Start menu entry"
+	LinkFolder_cleanup_legacy_kiosk
+	Files_cleanup_legacy_kiosk_icon
 	MarkErrorNumber
 	Files_install_kiosk_icon
 	if ErrorsOccurredSinceMark > 0
-		IsFatalError "Failed to install OPSI Kiosk icon"
+		IsFatalError "Failed to install OPSI-Web-Kiosk icon"
 	endif
 	ShellInAnIcon_set_kiosk_icon_permissions
 	if not ("0" = GetLastExitcode)
-		IsFatalError "Failed to set permissions on OPSI Kiosk icon"
+		IsFatalError "Failed to set permissions on OPSI-Web-Kiosk icon"
 	endif
 	MarkErrorNumber
 	LinkFolder_install_kiosk
 	if ErrorsOccurredSinceMark > 0
-		IsFatalError "Failed to install OPSI Kiosk Start menu entry"
+		IsFatalError "Failed to install OPSI-Web-Kiosk Start menu entry"
 	endif
 	
 	Defvar $InstallingVersion$ = strLoadTextFileWithEncoding("%ScriptPath%\files\opsi-client-agent.version", "utf-8")
@@ -863,20 +865,28 @@ DefFunc install_configuration() : void
 	[Files_copy_versionfile]
 	copy "%ScriptPath%\files\opsi-client-agent.version" "$BaseDir$\"
 
+	[LinkFolder_cleanup_legacy_kiosk]
+	set_basefolder common_programs
+	set_subfolder ""
+	delete_element "OPSI Kiosk"
+
+	[Files_cleanup_legacy_kiosk_icon]
+	del -f "$BaseDir$\opsi-kiosk.ico"
+
 	[Files_install_kiosk_icon]
-	copy "%ScriptPath%\files\opsi-kiosk.ico" "$BaseDir$\"
+	copy "%ScriptPath%\files\opsi-web-kiosk.ico" "$BaseDir$\"
 
 	[ShellInAnIcon_set_kiosk_icon_permissions]
-	icacls "$BaseDir$\opsi-kiosk.ico" /grant:r "*S-1-5-32-545:R"
+	icacls "$BaseDir$\opsi-web-kiosk.ico" /grant:r "*S-1-5-32-545:R"
 
 	[LinkFolder_install_kiosk]
 	set_basefolder common_programs
 	set_subfolder ""
 	set_link
-		name: OPSI Kiosk
+		name: OPSI-Web-Kiosk
 		target: "%System%\rundll32.exe"
 		parameters: url.dll,FileProtocolHandler https://localhost:4441/webkiosk/launch
-		icon_file: "$BaseDir$\opsi-kiosk.ico"
+		icon_file: "$BaseDir$\opsi-web-kiosk.ico"
 	end_link
 
 	[Registry_SetUninstallEntries]

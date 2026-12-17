@@ -23,7 +23,7 @@ Registry_uninstall_loginblocker /sysnative
 ShellCall("taskkill /f /im logonui.exe")
 Sub_uninstall_opsisystray
 
-Comment "Removing OPSI Kiosk Start menu entry"
+Comment "Removing OPSI-Web-Kiosk Start menu entry"
 LinkFolder_uninstall_kiosk
 
 Registry_del_keys /sysnative
@@ -49,6 +49,7 @@ DeleteVar "opsi_systray_start"
 set_basefolder common_programs
 set_subfolder ""
 delete_element "OPSI Kiosk"
+delete_element "OPSI-Web-Kiosk"
 
 [Registry_del_keys]
 deletekey [HKEY_LOCAL_MACHINE\SOFTWARE\opsi.org]
