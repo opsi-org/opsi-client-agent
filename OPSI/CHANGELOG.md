@@ -1,5 +1,10 @@
 ﻿# Changelog of opsi-client-agent
 
+## [4.3.29.7-1] - 2026-12-17
+
+### Changed
+- Update opsiclientd to 4.3.29.7 (Jan Schneider <j.schneider@uib.de>)
+
 ## [4.3.29.6-1] - 2026-12-17
 
 ### Changed
